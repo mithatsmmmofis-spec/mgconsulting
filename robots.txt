@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.mgconsultingtr.com/sitemap.xml
+Sitemap: https://www.mgconsultingtr.com/sitemap-mevzuat.xml
